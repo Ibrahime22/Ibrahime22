@@ -8,7 +8,9 @@ J'aime construire des logiciels utiles pour de vraies personnes, du serveur jusq
 
 Logiciel complet pour une association qui se réunit chaque mois : membres, réunions, émargement par code QR, vote en ligne, cotisations, caisse, collectes de solidarité, prêts et page personnelle pour chaque membre. Site installable (iPad, Mac, Windows, téléphone), mode hors ligne, français et anglais.
 
-**C# · .NET 10 · ASP.NET Core · SQLite · JavaScript · PWA · WPF · xUnit · Playwright · Docker · Caddy**
+**C# · .NET 10 · ASP.NET Core · SQLite · JavaScript · PWA · WPF · xUnit · Playwright · GitHub Actions · Docker · Caddy**
+
+Tests automatiques à chaque envoi de code, versions publiées, organisation Scrum (backlog, sprints) visible dans le dépôt.
 
 ➡️ [Voir le dépôt](https://github.com/Ibrahime22/reunion-mensuelle)
 
@@ -24,11 +26,29 @@ Logiciel complet pour une association qui se réunit chaque mois : membres, réu
 ## Compétences
 
 - **Langages** : C#, Java, JavaScript, TypeScript, PHP, Dart, Python, SQL, HTML, CSS, PowerShell
-- **Web et logiciel** : ASP.NET Core, WPF, Spring Boot, React, Next.js, API REST, tests automatisés
-- **Données** : SQLite, SQL Server, Oracle
+- **Web et logiciel** : ASP.NET Core, WPF, Spring Boot, Laravel, React, Next.js, Flutter, Node.js, API REST, tests automatisés
+- **Données** : SQLite, MySQL, SQL Server, Oracle
 - **Infrastructure** : Docker, Linux, Windows Server, Active Directory, Microsoft 365, Azure, réseaux TCP/IP
-- **Méthodes** : Scrum, Git, tests unitaires et de bout en bout
+- **Méthodes** : Scrum, Git, GitHub Actions, tests unitaires et de bout en bout
 
 ## Me joindre
 
 [LinkedIn](https://www.linkedin.com/in/ibrahima-diallo-31b52b160) · [Portfolio](https://portfolio-ibrahima-diallo.vercel.app)
+
+
+---
+
+<details>
+<summary><b>English</b></summary>
+
+### Hi, I'm Ibrahima Diallo 👋
+
+Bilingual (French, English) software developer and IT technician based in Gatineau, Quebec. DEC in Computer Programming (La Cité collégiale) and Bachelor's in Computer Engineering (UGANC, Conakry).
+
+I like building software that helps real people, from the server to the phone screen. I'm also interested in networking, system administration and cybersecurity.
+
+**Featured project: [reunion-mensuelle](https://github.com/Ibrahime22/reunion-mensuelle)**, complete management software for an association that meets monthly: members, meetings, QR code attendance, online voting, dues, cash box, solidarity collections, loans and a personal page for each member. Installable web app (iPad, Mac, Windows, phone), offline mode, French and English. C#, .NET 10, ASP.NET Core, SQLite, JavaScript, WPF, xUnit, Playwright, GitHub Actions, Docker.
+
+**Other projects**: [gestion-immobiliere](https://github.com/Ibrahime22/gestion-immobiliere) (Laravel, Spring Boot, Flutter, MySQL) · [Echange_briques](https://github.com/Ibrahime22/Echange_briques) (Node.js, Express, SQLite) · [Power-Apps-Projects](https://github.com/Ibrahime22/Power-Apps-Projects) (Power Apps) · [portfolio](https://github.com/Ibrahime22/portfolio) (Next.js, TypeScript)
+
+</details>
