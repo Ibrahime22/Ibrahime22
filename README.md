@@ -17,7 +17,7 @@ Logiciel complet pour une association qui se réunit chaque mois : membres, réu
 | Projet | Description |
 |---|---|
 | [gestion-immobiliere](https://github.com/Ibrahime22/gestion-immobiliere) | Application de gestion immobilière (Java, Spring Boot) |
-| [Echange_briques](https://github.com/Ibrahime22/Echange_briques) | [Décrivez ce projet en une ligne] |
+| [Echange_briques](https://github.com/Ibrahime22/Echange_briques) | Projet personnel |
 | [Power-Apps-Projects](https://github.com/Ibrahime22/Power-Apps-Projects) | Applications Microsoft Power Apps |
 | [portfolio](https://github.com/Ibrahime22/portfolio) | Mon portfolio (Next.js 14, TypeScript, Tailwind CSS) |
 
