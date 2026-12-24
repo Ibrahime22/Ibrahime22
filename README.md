@@ -16,14 +16,14 @@ Logiciel complet pour une association qui se réunit chaque mois : membres, réu
 
 | Projet | Description |
 |---|---|
-| [gestion-immobiliere](https://github.com/Ibrahime22/gestion-immobiliere) | Application de gestion immobilière (Java, Spring Boot) |
-| [Echange_briques](https://github.com/Ibrahime22/Echange_briques) | Projet personnel |
-| [Power-Apps-Projects](https://github.com/Ibrahime22/Power-Apps-Projects) | Applications Microsoft Power Apps |
-| [portfolio](https://github.com/Ibrahime22/portfolio) | Mon portfolio (Next.js 14, TypeScript, Tailwind CSS) |
+| [gestion-immobiliere](https://github.com/Ibrahime22/gestion-immobiliere) | Gestion immobilière : back-office Laravel, API Spring Boot, application mobile Flutter, MySQL |
+| [Echange_briques](https://github.com/Ibrahime22/Echange_briques) | Site d'échange de briques LEGO entre membres (Node.js, Express, Handlebars, SQLite) |
+| [Power-Apps-Projects](https://github.com/Ibrahime22/Power-Apps-Projects) | Deux applications Power Apps : gestion d'une association et gestion de tickets informatiques |
+| [portfolio](https://github.com/Ibrahime22/portfolio) | Mon portfolio en ligne sur Vercel (Next.js 14, TypeScript, Tailwind CSS) |
 
 ## Compétences
 
-- **Langages** : C#, Java, JavaScript, TypeScript, Python, SQL, HTML, CSS, PowerShell
+- **Langages** : C#, Java, JavaScript, TypeScript, PHP, Dart, Python, SQL, HTML, CSS, PowerShell
 - **Web et logiciel** : ASP.NET Core, WPF, Spring Boot, React, Next.js, API REST, tests automatisés
 - **Données** : SQLite, SQL Server, Oracle
 - **Infrastructure** : Docker, Linux, Windows Server, Active Directory, Microsoft 365, Azure, réseaux TCP/IP
