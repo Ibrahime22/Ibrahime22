@@ -1,6 +1,6 @@
 # Bonjour, je suis Ibrahima Diallo 👋
 
-Développeur logiciel et technicien informatique bilingue (français, anglais), basé à Gatineau. DEC en programmation informatique (La Cité collégiale) et baccalauréat en génie informatique (UGANC, Conakry).
+Développeur logiciel et technicien informatique bilingue (français, anglais), basé à Gatineau. DEC en programmation informatique (La Cité collégiale d'Ottawa, Ontario Canada) et baccalauréat en génie informatique (UGANC, Conakry).
 
 J'aime construire des logiciels utiles pour de vraies personnes, du serveur jusqu'à l'écran du téléphone, et je m'intéresse aussi aux réseaux, à l'administration de systèmes et à la cybersécurité.
 
